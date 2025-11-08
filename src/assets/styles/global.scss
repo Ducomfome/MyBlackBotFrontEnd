@@ -1,0 +1,116 @@
+/*
+ * Arquivo: /src/assets/styles/global.scss
+ *
+ * Estilos globais e variáveis de cor.
+*/
+
+// Variáveis de Cor
+:root {
+  --color-primary: #00ff00;        /* Verde Neon Principal */
+  --color-primary-dark: #00cc00;   /* Verde Neon Escuro */
+  --color-secondary: #00cccc;      /* Ciano Neon */
+  --color-accent: #cc00cc;         /* Magenta Neon */
+
+  --color-bg-primary: #1a1a1a;     /* Fundo Principal Escuro */
+  --color-bg-secondary: #2a2a2a;   /* Fundo Secundário Escuro */
+  --color-bg-card: #282828;        /* Fundo de Cards */
+  --color-bg-dark: #0f0f0f;        /* Fundo Mais Escuro */
+
+  --color-text-primary: #ffffff;   /* Texto Branco Principal */
+  --color-text-secondary: #aaaaaa; /* Texto Cinza Secundário */
+  --color-text-light: #f0f0f0;     /* Texto Branco Leve */
+
+  --color-border: #444444;         /* Borda Cinza */
+  --color-danger: #ff4444;         /* Vermelho para Erros */
+  --color-success: #44ff44;        /* Verde para Sucesso */
+
+  // Sombras
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23);
+  --shadow-lg: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+}
+
+// Reset Básico
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif; // Ou outra fonte que você goste
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+button {
+  cursor: pointer;
+  background-color: var(--color-primary);
+  color: var(--color-bg-primary); // Texto escuro no botão neon
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: var(--color-primary-dark);
+  }
+}
+
+// Estilos para input, etc. (adicione conforme necessário)
+input,
+textarea,
+select {
+  background-color: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  width: 100%;
+  margin-bottom: 1rem;
+
+  &:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 1px var(--color-primary);
+  }
+}
+/* ... (reset e variáveis :root) ... */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+  color: var(--color-text-primary);
+  
+  /* FUNDO ANIMADO */
+  background: linear-gradient(-45deg, #101010, #1E1E1E, #101010, #0a1a0a);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+/* Animação do Gradiente */
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ... (resto do seu css) ... */

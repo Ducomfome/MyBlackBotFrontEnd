@@ -1,0 +1,76 @@
+/*
+ * Arquivo: /src/features/auth/pages/LoginPage.scss
+ * Estilos da página de login.
+*/
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.login-box {
+  background-color: var(--color-bg-card);
+  padding: 2.5rem 3rem;
+  border-radius: 8px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--color-border);
+
+  h1 {
+    font-size: 2rem;
+    color: var(--color-primary); /* Verde Neon no título */
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--color-text-secondary);
+    margin-bottom: 2rem;
+  }
+}
+
+.google-login-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  
+  background-color: var(--color-text-primary); /* Botão branco */
+  color: #333; /* Texto escuro */
+  font-size: 1rem;
+  font-weight: 600;
+  
+  border: none;
+  border-radius: 50px; /* Bem redondo */
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    opacity: 0.9;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+}
+/* ... (código existente do .login-container, .login-box, etc) ... */
+
+/* ANIMAÇÃO "PIKA" DE ENTRADA */
+.login-box {
+  // ... (estilos existentes)
+  
+  /* Adiciona a animação */
+  animation: fadeInFromBottom 0.6s ease-out forwards;
+  opacity: 0; // Começa invisível
+}
+
+@keyframes fadeInFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(20px); // Começa 20px para baixo
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0); // Sobe para a posição normal
+  }
+}
